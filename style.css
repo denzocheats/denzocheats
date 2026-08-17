@@ -1,0 +1,343 @@
+/* --- Base Styles & Background --- */
+body {
+    background-color: #0b0f0e;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.bg-grid {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 255, 102, 0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 255, 102, 0.03) 1px, transparent 1px);
+    background-size: 30px 30px;
+    z-index: -1;
+}
+
+/* --- Glowing Particles Background Effect --- */
+#particle-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -999;
+    pointer-events: none;
+    background-color: #0b0f0e;
+}
+
+/* --- Header & Navigation --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(11, 15, 14, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0, 255, 102, 0.1);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-text-red {
+    color: #ff3333;
+}
+
+.logo-text-white {
+    color: #ffffff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #8ca090;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #00ff66;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #8ca090;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #00ff66;
+}
+
+/* --- Hero Section --- */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.logo-glow-container {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.logo-circle {
+    width: 120px;
+    height: 120px;
+    background: #121816;
+    border: 2px solid #00ff66;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 25px rgba(0, 255, 102, 0.3);
+}
+
+.logo-red {
+    color: #ff3333;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo-white {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.hero-title {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.text-red {
+    color: #ff3333;
+}
+
+.text-white {
+    color: #ffffff;
+}
+
+.subtitle {
+    color: #8ca090;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.explore-btn, .btn-blue-outline, .btn-red-fill {
+    padding: 12px 30px;
+    background: transparent;
+    border: 2px solid #00ff66;
+    color: #00ff66;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.explore-btn:hover, .btn-blue-outline:hover {
+    background: #00ff66;
+    color: #0b0f0e;
+    box-shadow: 0 0 20px rgba(0, 255, 102, 0.6);
+}
+
+/* --- Sections & Cards --- */
+.section-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.section-container.wide {
+    max-width: 1200px;
+}
+
+.section-title {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.pricing-grid-4, .download-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card-blue, .card-blue-dl, .guild-card {
+    background: #121816;
+    border: 1px solid rgba(0, 255, 102, 0.2);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card-blue:hover, .card-blue-dl:hover, .guild-card:hover {
+    border-color: #00ff66;
+    transform: translateY(-5px);
+}
+
+.card-blue h3, .card-blue-dl h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.price-blue {
+    color: #00ff66;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* --- Accordions & Updates --- */
+.accordion {
+    background: #121816;
+    border: 1px solid rgba(0, 255, 102, 0.2);
+    border-radius: 6px;
+    margin-bottom: 15px;
+    text-align: left;
+    padding: 15px 20px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.accordion summary {
+    font-weight: bold;
+    outline: none;
+}
+
+.accordion ul {
+    margin-top: 10px;
+    padding-left: 20px;
+    color: #8ca090;
+}
+
+.accordion ul li {
+    margin: 5px 0;
+}
+
+/* --- Guild & Top Players --- */
+.guild-info {
+    color: #8ca090;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: rgba(255, 255, 102, 0.1);
+    margin: 15px 0;
+}
+
+.req-list {
+    text-align: left;
+    color: #8ca090;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.req-list li {
+    margin: 8px 0;
+}
+
+.full-width {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.top-players {
+    background: #121816;
+    border: 1px solid rgba(0, 255, 102, 0.2);
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.top-players p {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    margin: 0;
+    font-weight: bold;
+}
+
+.top-players span {
+    color: #00ff66;
+    margin-right: 15px;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #070a09;
+    color: #8ca090;
+    border-top: 1px solid rgba(0, 255, 102, 0.1);
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+/* ==========================================
+   ✨ ANIMATION EFFECTS ✨
+   ========================================== */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+
+.logo-circle {
+    animation: float 4s ease-in-out infinite;
+}
+
+.card-blue, .card-blue-dl {
+    animation: float 5s ease-in-out infinite;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section-container, .hero-title, .subtitle {
+    animation: fadeInUp 0.8s ease-out;
+}
